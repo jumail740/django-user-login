@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center;">Login</h1>
+    <div style="display: flex; justify-content: end;">
+        <p>i dont have any account</p>
+        <a href="../register" style="padding-top: 16px; padding-left: 3px;">create account</a>
+    </div>
+    <form action="" method="post" style="text-align: center;">
+        {% csrf_token %}
+        <input style=" border-radius: 5px;" type="email" name="email" placeholder="Email" id=""><br><br>
+        <input style="border-radius: 5px;" type="password" name="password" placeholder="Password" id=""><br><br>
+        <input style="border-radius: 5px;" type="submit" value="Login">
+    </form>
+
+</body>
+</html>
